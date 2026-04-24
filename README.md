@@ -2,7 +2,7 @@
 
 Interactive **Streamlit** app for **financial statement-style benchmarking** across listed companies (ACC102 Track 4 — business / accounting / finance dataset).
 
-> **Repository:** [github.com/yqc-666zz/corporate-financial-reporting-dashboard](https://github.com/yqc-666zz/corporate-financial-reporting-dashboard)  
+> **Repository:** [github.com/yqc-666zz/corporate-financial-reportingdashboard](https://github.com/yqc-666zz/corporate-financial-reportingdashboard)  
 > **Note:** This product replaces an earlier air-quality prototype so the dataset aligns with ACC102’s **business / finance / accounting** requirement.
 
 ## Problem & users
@@ -53,7 +53,7 @@ corporate-financial-reporting-dashboard/
 
 ## Product / demo link
 
-> **GitHub repository:** [yqc-666zz/corporate-financial-reporting-dashboard](https://github.com/yqc-666zz/corporate-financial-reporting-dashboard)  
+> **GitHub repository:** [yqc-666zz/corporate-financial-reportingdashboard](https://github.com/yqc-666zz/corporate-financial-reportingdashboard)  
 > **How to use:** Clone the repository, install dependencies, and run `streamlit run app.py` locally.  
 > **Demo video:** Mediasite link — to be added after recording.
 
